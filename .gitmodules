@@ -1,0 +1,6 @@
+[submodule "api-telematik"]
+	path = api-telematik
+	url = https://github.com/med-united/api-telematik.git
+[submodule "spec-VSDM2"]
+	path = spec-VSDM2
+	url = https://github.com/gematik/spec-VSDM2.git
